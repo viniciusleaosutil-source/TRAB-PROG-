@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Conversor de Temperatura</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Conversor de Temperatura</h1>
+    <select id="tipoConversao">
+      <option value="CtoF">Celsius para Fahrenheit</option>
+      <option value="FtoC">Fahrenheit para Celsius</option>
+    </select>
+    <input type="number" id="valorTemperatura" placeholder="Digite a temperatura" />
+    <button onclick="converter()">Converter</button>
+    <div class="resultado" id="resultado"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
